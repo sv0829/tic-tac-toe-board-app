@@ -6,7 +6,7 @@ public class UC5_ValidateMove {
         // Check bounds
         if (row < 0 || row > 2 || col < 0 || col > 2) {
             System.out.println("Invalid move! Row and column must be between 0 and 2.");
-            return false;
+            return false; 
         }
 
         // Check if cell is empty
